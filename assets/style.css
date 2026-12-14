@@ -142,6 +142,20 @@ figcaption {
   width: 100%;
 }
 
+.seal-link {
+  display: inline-flex;
+  filter: hue-rotate(-25deg) brightness(.76) contrast(2);
+  vertical-align: middle;
+  padding: 9px 13px;
+  margin: -10px -13px -8px -6px;
+  transform: rotate(3deg);
+}
+
+.seal-link:hover {
+  opacity: 1;
+  transform: rotate(-4deg) scale(1.13);
+}
+
 /* waisi.live webring bar. It is a cross-origin iframe, so the site's CSS can't
    reach inside it; colours and type are passed as query params on the src (see
    partials/footer.html). Out here we only own the box: no border, and the

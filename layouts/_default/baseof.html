@@ -8,8 +8,10 @@
   {{- $css := resources.Get "style.css" | fingerprint }}
   <link rel="stylesheet" href="{{ $css.RelPermalink }}">
   <link rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Pinyon+Script:100,100italic,20…alic,500,500italic,600,600italic,700,700italic,800,800italic,900,900italic" media="all">
+  {{ block "extraHead" . }}{{ end }}
 </head>
 <body{{ if .IsHome }} class="home"{{ end }}>
+  {{ block "body" . }}
   {{ partial "header.html" . }}
 
   <main class="container">
@@ -17,5 +19,6 @@
   </main>
 
   {{ partial "footer.html" . }}
+  {{ end }}
 </body>
 </html>

@@ -1,0 +1,62 @@
+{{ define "extraHead" }}
+  <meta name="robots" content="noindex">
+  <link rel="stylesheet" href="stamps.css">
+  <link rel="preload" as="image" href="impression.png">
+  <script defer src="stamps.js"></script>
+{{ end }}
+
+{{ define "body" }}
+  <header class="site-header">
+    <div class="header-content">
+      <a id="home" class="site-name" href="{{ "/" | relLangURL }}">{{ .Site.Title }}</a>
+      <button id="sound" aria-label="Sound" aria-pressed="true">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M3 9h4l5-4v14l-5-4H3z"/>
+          <path class="on" d="M15.5 8.5a5 5 0 0 1 0 7M18 5.5a9 9 0 0 1 0 13"/>
+          <path class="off" d="m16 10 5 5m0-5-5 5"/>
+        </svg>
+      </button>
+    </div>
+  </header>
+  <main>
+    <!-- Map pigment density in the original orange impression to vermilion. -->
+    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
+      <filter id="vermilion" color-interpolation-filters="sRGB">
+        <feColorMatrix values="0 0 .42 0 .59
+                               0 0 1.2 0 -.18
+                               0 0 1.3 0 -.28
+                               0 0 0 1 0"/>
+      </filter>
+    </svg>
+    <div id="paper" role="button" aria-label="Press the selected seal here" aria-disabled="true"></div>
+    <!-- One .tool per seal. Size is relative to 雪斋. -->
+    <div class="tool" data-name="雪斋" data-print="impression.png" data-size="1" data-ratio=".34">
+      <div class="shadow"></div>
+      <button class="seal" id="seal" aria-label="Select the 雪斋 seal" aria-pressed="false">
+        <span class="stone plum" aria-hidden="true">
+          <img src="plum-stone.webp" alt="" draggable="false">
+          <!-- 雪斋. Keep the photographed strokes, undoing the camera angle. -->
+          <svg class="inscription" viewBox="144 376 42 108">
+            <image href="inscription.png" width="96" height="128"
+                   transform="matrix(1.03334 .18739 -.38550 1.01817 139.9806 359.4191)"/>
+          </svg>
+        </span>
+      </button>
+    </div>
+    <noscript>Enable JavaScript to press the seal.</noscript>
+  </main>
+  <footer class="site-footer" hidden>
+    <div class="footer-main">
+      <button id="undo" aria-label="Undo" title="Undo">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M9 4 3 10l6 6M3 10h11a6 6 0 0 1 6 6v3"/>
+        </svg>
+      </button>
+      <button id="clear" aria-label="Fresh sheet" title="Fresh sheet">
+        <svg viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M21 4v6h-6M21 10a9 9 0 1 0-.9 6"/>
+        </svg>
+      </button>
+    </div>
+  </footer>
+{{ end }}
