@@ -2,6 +2,7 @@
   <meta name="robots" content="noindex">
   <link rel="stylesheet" href="stamps.css">
   <link rel="preload" as="image" href="impression.png">
+  <link rel="preload" as="image" href="changle-impression.png">
   <script defer src="stamps.js"></script>
 {{ end }}
 
@@ -19,7 +20,7 @@
     </div>
   </header>
   <main>
-    <!-- Map pigment density in the original orange impression to vermilion. -->
+    <!-- Map the photographed ink density to vermilion on white paper. -->
     <svg width="0" height="0" aria-hidden="true" style="position:absolute">
       <filter id="vermilion" color-interpolation-filters="sRGB">
         <feColorMatrix values="0 0 .42 0 .59
@@ -27,10 +28,21 @@
                                0 0 1.3 0 -.28
                                0 0 0 1 0"/>
       </filter>
+      <!-- On black the red channel measures the ink. Soften midtones to
+           match the pale strokes of 雪斋 while keeping the darkest ink. -->
+      <filter id="vermilion-on-black" color-interpolation-filters="sRGB">
+        <feComponentTransfer>
+          <feFuncR type="gamma" exponent="1.32"/>
+        </feComponentTransfer>
+        <feColorMatrix values="-.42 0 0 0 1.01
+                               -1.2 0 0 0 1.02
+                               -1.3 0 0 0 1.02
+                                0 0 0 1 0"/>
+      </filter>
     </svg>
     <div id="paper" role="button" aria-label="Press the selected seal here" aria-disabled="true"></div>
-    <!-- One .tool per seal. Size is relative to 雪斋. -->
-    <div class="tool" data-name="雪斋" data-print="impression.png" data-size="1" data-ratio=".34">
+    <!-- Size is relative to 雪斋. Ratio is print height / seal height, aspect is print width / height. -->
+    <div class="tool" data-name="雪斋" data-print="impression.png" data-size="1" data-ratio=".34" data-aspect=".4625">
       <div class="shadow"></div>
       <button class="seal" id="seal" aria-label="Select the 雪斋 seal" aria-pressed="false">
         <span class="stone plum" aria-hidden="true">
@@ -40,6 +52,14 @@
             <image href="inscription.png" width="96" height="128"
                    transform="matrix(1.03334 .18739 -.38550 1.01817 139.9806 359.4191)"/>
           </svg>
+        </span>
+      </button>
+    </div>
+    <div class="tool" data-name="長樂無極" data-print="changle-impression.png" data-paper="black" data-size="1.06" data-ratio=".51" data-aspect="1">
+      <div class="shadow"></div>
+      <button class="seal" aria-label="Select the 長樂無極 seal" aria-pressed="false">
+        <span class="stone amber" aria-hidden="true">
+          <img src="changle-stone.jpg" alt="" draggable="false">
         </span>
       </button>
     </div>

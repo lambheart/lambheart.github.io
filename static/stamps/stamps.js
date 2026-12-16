@@ -85,10 +85,10 @@ function play(buffer) {
 
 const tools = Array.from(stage.querySelectorAll('.tool'), el => {
   const button = el.querySelector('.seal');
-  const {name, print, size, ratio} = el.dataset;
+  const {name, print, size, ratio, aspect} = el.dataset;
   button.ariaLabel = zh ? `选择${name}印章` : `Select the ${name} seal`;
   return {
-    el, button, name, print, size: Number(size), ratio: Number(ratio),
+    el, button, name, print, size: Number(size), ratio: Number(ratio), aspect: Number(aspect),
     stone: el.querySelector('.stone'), shadow: el.querySelector('.shadow')
   };
 });
@@ -144,7 +144,9 @@ function layout() {
 
   tools.forEach((tool, i) => {
     tool.height = unit * tool.size;
+    tool.width = tool.height * tool.ratio;
     tool.el.style.setProperty('--height', tool.height + 'px');
+    tool.el.style.setProperty('--width', tool.width + 'px');
     const row = Math.floor(i / columns), col = i % columns;
     const count = Math.min(columns, tools.length - row * columns);
     let x = w / 2 + (col - (count - 1) / 2) * gapX;
@@ -163,7 +165,8 @@ function layout() {
 
 function customRest(tool, x, y) {
   const margin = tool.height * .62;
-  return resting(tool, clamp(x, 32, innerWidth - 32), clamp(y, margin, innerHeight - margin));
+  const side = Math.max(32, tool.width * .56);
+  return resting(tool, clamp(x, side, innerWidth - side), clamp(y, margin, innerHeight - margin));
 }
 
 function settle(tool) {
@@ -206,7 +209,9 @@ function impress(tool, print) {
   mark.src = tool.print;
   mark.alt = zh ? `${tool.name}印记` : `${tool.name} seal impression`;
   mark.className = 'print';
-  mark.style.height = tool.height * tool.ratio + 'px';
+  mark.classList.toggle('from-black', tool.el.dataset.paper === 'black');
+  mark.style.height = tool.width + 'px';
+  mark.style.width = tool.width * tool.aspect + 'px';
   mark.style.left = 100 * print.x / innerWidth + '%';
   mark.style.top = 100 * print.y / innerHeight + '%';
   mark.style.transform = 'translate(-50%, -50%)';
@@ -230,9 +235,10 @@ function press(x, y) {
   cancelAnimationFrame(tool.frame);
   ready = false;
   layout();
-  const half = tool.height * tool.ratio / 2;
+  const half = tool.width / 2;
+  const halfWidth = half * Math.max(.6, tool.aspect);
   const print = {
-    x: clamp(x, half * .6, innerWidth - half * .6),
+    x: clamp(x, halfWidth, innerWidth - halfWidth),
     y: clamp(y, half, innerHeight - half)
   };
   if (reduced.matches) {
@@ -244,7 +250,7 @@ function press(x, y) {
   const start = tool.pose;
   const target = {...print, y: print.y + half, lift: 0, zoom: 1};
   const raised = {...target, lift: .43};
-  const released = {...target, lift: .42};
+  const released = {...target, lift: Math.max(.42, tool.ratio + .08)};
   tool.el.classList.remove('idle');
   pressing = tool;
 
@@ -345,7 +351,13 @@ for (const tool of tools) {
   };
 }
 
-paper.onclick = e => press(e.clientX, e.clientY);
+// When a seal moves instantly, a touch can end with a click on the paper
+// underneath it. Only stamp for a tap that started on the paper.
+let startedOnPaper = false;
+stage.onpointerdown = e => { startedOnPaper = e.target === paper; };
+paper.onclick = e => {
+  if (startedOnPaper || !e.detail) press(e.clientX, e.clientY);
+};
 paper.onkeydown = e => {
   if (e.key === 'Enter' || e.key === ' ') {
     e.preventDefault();
