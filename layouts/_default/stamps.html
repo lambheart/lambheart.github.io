@@ -23,6 +23,10 @@
     <!-- Map the photographed ink density to vermilion on white paper. -->
     <svg width="0" height="0" aria-hidden="true" style="position:absolute">
       <filter id="vermilion" color-interpolation-filters="sRGB">
+        <!-- A light unsharp mask brings the softer 74 × 160 雪斋 photo
+             closer to 長樂無極 while keeping the original fine strokes. -->
+        <feGaussianBlur stdDeviation=".82" result="soft"/>
+        <feComposite in="SourceGraphic" in2="soft" operator="arithmetic" k2="1.4" k3="-.4"/>
         <feColorMatrix values="0 0 .42 0 .59
                                0 0 1.2 0 -.18
                                0 0 1.3 0 -.28
