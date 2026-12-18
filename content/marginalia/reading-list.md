@@ -24,7 +24,7 @@ Each listing redirects to a Wikipedia page for the book, or the most all-encompa
 
 #### FICTION
 - *<a href="https://en.wikipedia.org/wiki/Ulysses_(novel)" target="_blank" rel="noopener">Ulysses</a>*, James Joyce
-  - *<a href="https://www.ucpress.edu/books/ulysses-annotated" target="_blank" rel="noopener">Ulysses Annotated</a>*, Don Gifford with Robert J. Seidman. Keep this handy as you read. It explains Joyce’s puns, literary allusions, and Dublin slang.
+  - *<a href="https://www.ucpress.edu/books/ulysses-annotated" target="_blank" rel="noopener">Ulysses Annotated</a>*, Don Gifford with Robert J. Seidman (helpful for understanding Joyce's puns, literary allusions, and Dublin context)
 - *<a href="https://en.wikipedia.org/wiki/Beloved_(novel)" target="_blank" rel="noopener">Beloved</a>*, Toni Morrison
 - *<a href="https://en.wikipedia.org/wiki/The_Gadfly" target="_blank" rel="noopener">The Gadfly</a>*, Ethel Voynich
 - <a href="https://en.wikipedia.org/wiki/James_Baldwin" target="_blank" rel="noopener">James Baldwin</a>

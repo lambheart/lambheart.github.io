@@ -24,7 +24,7 @@ date: 2026-12-18
 
 #### 小说与戏剧
 - *<a href="https://en.wikipedia.org/wiki/Ulysses_(novel)" target="_blank" rel="noopener">尤利西斯</a>*，詹姆斯·乔伊斯
-  - *<a href="https://www.ucpress.edu/books/ulysses-annotated" target="_blank" rel="noopener">Ulysses Annotated</a>*，Don Gifford 著，Robert J. Seidman 协作。读《尤利西斯》时不妨把这本书放在手边，随时查查乔伊斯笔下的双关语、文学典故和都柏林俚语。
+  - *<a href="https://www.ucpress.edu/books/ulysses-annotated" target="_blank" rel="noopener">Ulysses Annotated</a>*，Don Gifford 著，Robert J. Seidman 协作（有助于理解乔伊斯笔下的双关语、文学典故和当时都柏林的社会文化背景）
 - *<a href="https://en.wikipedia.org/wiki/Beloved_(novel)" target="_blank" rel="noopener">宠儿</a>*，托妮·莫里森
 - *<a href="https://en.wikipedia.org/wiki/The_Gadfly" target="_blank" rel="noopener">牛虻</a>*，艾捷尔·伏尼契
 - <a href="https://en.wikipedia.org/wiki/James_Baldwin" target="_blank" rel="noopener">詹姆斯·鲍德温</a>
