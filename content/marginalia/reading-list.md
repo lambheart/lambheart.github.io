@@ -1,9 +1,9 @@
 ---
 description: "Books, poetry, films, and essays I recommend to friends and peers, from China and sociology to literature and art."
 title: "Reading List"
-date: 2026-09-14
+date: 2026-12-18
 ---
-*Last updated 2026 September 14*
+*Last updated 2026 December 18*
 
 This is an actively maintained library of reading materials that I personally recommend to my friends and peers, either because they were profound and transformative, or good introductory texts to an array of subject matters. Sometimes, I list only a writer name.
 
@@ -24,6 +24,8 @@ Each listing redirects to a Wikipedia page for the book, or the most all-encompa
 
 #### FICTION
 - *<a href="https://en.wikipedia.org/wiki/Ulysses_(novel)" target="_blank" rel="noopener">Ulysses</a>*, James Joyce
+  - *<a href="https://www.ucpress.edu/books/ulysses-annotated" target="_blank" rel="noopener">Ulysses Annotated</a>*, Don Gifford with Robert J. Seidman. Keep this handy as you read. It explains Joyce’s puns, literary allusions, and Dublin slang.
+- *<a href="https://en.wikipedia.org/wiki/Beloved_(novel)" target="_blank" rel="noopener">Beloved</a>*, Toni Morrison
 - *<a href="https://en.wikipedia.org/wiki/The_Gadfly" target="_blank" rel="noopener">The Gadfly</a>*, Ethel Voynich
 - <a href="https://en.wikipedia.org/wiki/James_Baldwin" target="_blank" rel="noopener">James Baldwin</a>
 - *<a href="https://en.wikipedia.org/wiki/2666" target="_blank" rel="noopener">2666</a>*, Roberto Bolaño

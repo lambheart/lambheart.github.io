@@ -1,9 +1,9 @@
 ---
 description: "推荐给朋友和同辈的书籍、诗歌、电影与随笔，涵盖中国研究、社会学、文学和艺术。"
 title: "推荐阅读"
-date: 2026-09-14
+date: 2026-12-18
 ---
-*最后更新于2026年9月14日*
+*最后更新于2026年12月18日*
 
 这里收录了我会推荐给朋友和同辈的读物，并持续更新。有些作品深刻地改变了我的想法，有些则是进入某个领域很好的起点。有时我只列出作者的名字。
 
@@ -24,6 +24,8 @@ date: 2026-09-14
 
 #### 小说与戏剧
 - *<a href="https://en.wikipedia.org/wiki/Ulysses_(novel)" target="_blank" rel="noopener">尤利西斯</a>*，詹姆斯·乔伊斯
+  - *<a href="https://www.ucpress.edu/books/ulysses-annotated" target="_blank" rel="noopener">Ulysses Annotated</a>*，Don Gifford 著，Robert J. Seidman 协作。读《尤利西斯》时不妨把这本书放在手边，随时查查乔伊斯笔下的双关语、文学典故和都柏林俚语。
+- *<a href="https://en.wikipedia.org/wiki/Beloved_(novel)" target="_blank" rel="noopener">宠儿</a>*，托妮·莫里森
 - *<a href="https://en.wikipedia.org/wiki/The_Gadfly" target="_blank" rel="noopener">牛虻</a>*，艾捷尔·伏尼契
 - <a href="https://en.wikipedia.org/wiki/James_Baldwin" target="_blank" rel="noopener">詹姆斯·鲍德温</a>
 - *<a href="https://en.wikipedia.org/wiki/2666" target="_blank" rel="noopener">2666</a>*，罗贝托·波拉尼奥
