@@ -1,5 +1,5 @@
 ---
-title: "Writing"
+title: "Selected Writing"
 ---
 
 Long-form essays and papers.

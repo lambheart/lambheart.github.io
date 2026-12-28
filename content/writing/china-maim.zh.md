@@ -2,7 +2,8 @@
 description: "一次关于中国是否会参与 MAIM 式博弈的思考：经济筹码、反击一方的战略优势，以及保持克制的条件。"
 title: "中国会参与 MAIM 式博弈吗？"
 date: 2026-06-30
-weight: 1
+build:
+  list: never
 ---
 2026 06 30
 

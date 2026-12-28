@@ -16,7 +16,7 @@ description: "李琬瑜关注中美两国的战略思维，以及中国的 AI �
 
 我熟悉理性选择理论、博弈论（尤其是谢林的研究）、政治行为、政权崩溃和比较历史研究方法。
 
-我为 [Project Synesis](https://project-synesis.org/) 设计了研究方法，并梳理了相关背景。这个项目追踪美国以外各国家和地区就 AI 风险发表的公开声明。我也经常[写研究短文](https://lambheart.substack.com/)，解读中国政策文件，或梳理我对中国 AI 发展状况的直觉与判断。
+我为 [Project Synesis](https://project-synesis.org/) 设计了研究方法，并梳理了相关背景。这个项目追踪美国以外各国家和地区就 AI 风险发表的公开声明。我也经常[写研究短文](https://blog.wanyuli.com/)，解读中国政策文件，或梳理我对中国 AI 发展状况的直觉与判断。
 
 **修读课程**
 
