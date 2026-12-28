@@ -20,30 +20,7 @@
     </div>
   </header>
   <main>
-    <!-- Map the photographed ink density to vermilion on white paper. -->
-    <svg width="0" height="0" aria-hidden="true" style="position:absolute">
-      <filter id="vermilion" color-interpolation-filters="sRGB">
-        <!-- A light unsharp mask brings the softer 74 × 160 雪斋 photo
-             closer to 長樂無極 while keeping the original fine strokes. -->
-        <feGaussianBlur stdDeviation=".82" result="soft"/>
-        <feComposite in="SourceGraphic" in2="soft" operator="arithmetic" k2="1.4" k3="-.4"/>
-        <feColorMatrix values="0 0 .42 0 .59
-                               0 0 1.2 0 -.18
-                               0 0 1.3 0 -.28
-                               0 0 0 1 0"/>
-      </filter>
-      <!-- On black the red channel measures the ink. Soften midtones to
-           match the pale strokes of 雪斋 while keeping the darkest ink. -->
-      <filter id="vermilion-on-black" color-interpolation-filters="sRGB">
-        <feComponentTransfer>
-          <feFuncR type="gamma" exponent="1.32"/>
-        </feComponentTransfer>
-        <feColorMatrix values="-.42 0 0 0 1.01
-                               -1.2 0 0 0 1.02
-                               -1.3 0 0 0 1.02
-                                0 0 0 1 0"/>
-      </filter>
-    </svg>
+    {{ partial "seal-filters.html" . }}
     <div id="paper" role="button" aria-label="Press the selected seal here" aria-disabled="true"></div>
     <!-- Size is relative to 雪斋. Ratio is print height / seal height, aspect is print width / height. -->
     <div class="tool" data-name="雪斋" data-print="impression.png" data-size="1" data-ratio=".34" data-aspect=".4625">

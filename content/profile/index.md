@@ -8,9 +8,9 @@ Celeste Li
 
 Hello. I'm interested in US-China strategic thinking and China AI policy. 
 
-I'm currently conducting independent China research on grant from Redwood Research, with writing mentorship from Alexa Pan. I'm also evaluating assumptions about China in different forecasting scenarios, under the mentorship of Naci Cankaya.
+I'm an incoming IAPS Policy Research Fellow and currently conduct independent research on China with a grant from Redwood Research and writing mentorship from Alexa Pan. I was previously a SPAR fellow with Naci Cankaya.
 
-I contract with METR and am a co-founder with Jasmine Li on [Babel Translation](https://aistranslate.org) for safety organizations.
+Jasmine Li and I co-founded [Babel Translation](https://aistranslate.org), which provides translation services for AI safety organizations. I mentor for [SPAR](https://sparai.org/) and [Pathfinder](https://pathfinder.kairos-project.org/).
 
 I studied Sociology and Computer Science at the University of Wisconsin-Madison and served as Policy Lead for the Wisconsin AI Safety Initiative.
 
@@ -26,6 +26,8 @@ I designed methodology and context for [Project Synesis](https://project-synesis
 - Classical Sociological Theory
 - Probability and Info Theory in Machine Learning
 - Matrix Methods in Machine Learning
+
+{{< profile-seals >}}
 
 **LANGUAGES**
 - English

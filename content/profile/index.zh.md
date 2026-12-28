@@ -8,9 +8,9 @@ description: "李琬瑜关注中美两国的战略思维，以及中国的 AI �
 
 你好。我关注中美两国的战略思维，以及中国的 AI 政策。
 
-目前，我获得 Redwood Research 的资助，独立开展中国研究，并由 Alexa Pan 指导写作。我也在 Naci Cankaya 的指导下，评估不同预测情景中关于中国的假设是否成立。
+我即将加入 IAPS，担任政策研究员（Policy Research Fellow）。目前，我在 Redwood Research 的资助下独立开展中国研究，由 Alexa Pan 指导写作。我曾是 SPAR 研究员，导师是 Naci Cankaya。
 
-我为 METR 提供合约服务，也与 Jasmine Li 共同创办了 [Babel Translation](https://aistranslate.org)，为 AI 安全机构提供翻译服务。
+我与 Jasmine Li 共同创办了 [Babel Translation](https://aistranslate.org)，为 AI 安全机构提供翻译服务。我也在 [SPAR](https://sparai.org/) 和 [Pathfinder](https://pathfinder.kairos-project.org/) 担任导师。
 
 我在威斯康星大学麦迪逊分校学习了社会学和计算机科学，曾担任威斯康星 AI 安全倡议（Wisconsin AI Safety Initiative）的政策负责人。
 
@@ -27,6 +27,8 @@ description: "李琬瑜关注中美两国的战略思维，以及中国的 AI �
 - 古典社会学理论
 - 机器学习中的概率与信息论
 - 机器学习中的矩阵方法
+
+{{< profile-seals >}}
 
 **语言**
 

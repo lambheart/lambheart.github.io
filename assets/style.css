@@ -156,6 +156,24 @@ figcaption {
   transform: rotate(-4deg) scale(1.13);
 }
 
+.profile-seals {
+  float: right;
+  margin: 1.75rem 0 0.5rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.profile-seals img:first-child {
+  margin-right: 18px;
+  filter: url(#vermilion) saturate(.8);
+}
+
+.profile-seals img:last-child {
+  filter: url(#vermilion-on-black) saturate(.8);
+}
+
 /* waisi.live webring bar. It is a cross-origin iframe, so the site's CSS can't
    reach inside it; colours and type are passed as query params on the src (see
    partials/footer.html). Out here we only own the box: no border, and the
