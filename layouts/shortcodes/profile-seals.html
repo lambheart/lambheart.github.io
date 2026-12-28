@@ -1,6 +1,6 @@
 {{ partial "seal-filters.html" .Page }}
 {{ $zh := eq .Page.Language.Lang "zh" }}
-<a class="profile-seals" href="{{ "stamps/" | relURL }}{{ if $zh }}?lang=zh{{ end }}" aria-label="{{ if $zh }}印谱 · 雪斋、長樂無極{{ else }}Seals · 雪斋 and 長樂無極{{ end }}">
-  <img src="{{ "stamps/impression.png" | relURL }}" width="25" height="54" alt="">
+<a class="profile-seals" href="{{ "stamps/" | relURL }}{{ if $zh }}?lang=zh{{ end }}" aria-label="{{ if $zh }}印谱 · 長樂無極、雪斋{{ else }}Seals · 長樂無極 and 雪斋{{ end }}">
   <img src="{{ "stamps/changle-impression.png" | relURL }}" width="88" height="88" alt="">
+  <img src="{{ "stamps/impression.png" | relURL }}" width="25" height="54" alt="">
 </a>

@@ -27,8 +27,6 @@ I designed methodology and context for [Project Synesis](https://project-synesis
 - Probability and Info Theory in Machine Learning
 - Matrix Methods in Machine Learning
 
-{{< profile-seals >}}
-
 **LANGUAGES**
 - English
 - Mandarin Chinese 
@@ -36,3 +34,4 @@ I designed methodology and context for [Project Synesis](https://project-synesis
 - Ancient Greek
 - Biblical Hebrew
 
+{{< profile-seals >}}

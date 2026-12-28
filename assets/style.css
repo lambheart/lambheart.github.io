@@ -157,21 +157,21 @@ figcaption {
 }
 
 .profile-seals {
-  float: right;
-  margin: 1.75rem 0 0.5rem 1rem;
+  width: fit-content;
+  margin: 1.25rem 0 0 auto;
   display: flex;
   flex-direction: column;
-  align-items: center;
+  align-items: flex-end;
   gap: 10px;
 }
 
 .profile-seals img:first-child {
-  margin-right: 18px;
-  filter: url(#vermilion) saturate(.8);
+  filter: url(#vermilion-on-black) saturate(.8);
 }
 
 .profile-seals img:last-child {
-  filter: url(#vermilion-on-black) saturate(.8);
+  margin-right: 3px;
+  filter: url(#vermilion) saturate(.8);
 }
 
 /* waisi.live webring bar. It is a cross-origin iframe, so the site's CSS can't
