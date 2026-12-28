@@ -142,20 +142,6 @@ figcaption {
   width: 100%;
 }
 
-.seal-link {
-  display: inline-flex;
-  filter: hue-rotate(-25deg) brightness(.76) contrast(2);
-  vertical-align: middle;
-  padding: 9px 13px;
-  margin: -10px -13px -8px -6px;
-  transform: rotate(3deg);
-}
-
-.seal-link:hover {
-  opacity: 1;
-  transform: rotate(-4deg) scale(1.13);
-}
-
 .profile-seals {
   width: fit-content;
   margin: 1.25rem 0 0 auto;
