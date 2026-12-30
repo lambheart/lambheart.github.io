@@ -14,8 +14,6 @@ Jasmine Li and I co-founded [Babel Translation](https://aistranslate.org), which
 
 I studied Sociology and Computer Science at the University of Wisconsin-Madison and served as Policy Lead for the Wisconsin AI Safety Initiative.
 
-I'm well-versed in rational-choice theory, game theory (Schelling), political behavior, regime breakdown, and comparative historical methods.
-
 I designed methodology and context for [Project Synesis](https://project-synesis.org/), which tracks public statements by non-US jurisdiction on AI risk. I regularly [write](https://blog.wanyuli.com/) memos of Chinese policy documents or my intuitions on the China AI landscape.
 
 **COURSEWORK**
